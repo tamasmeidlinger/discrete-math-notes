@@ -93,6 +93,32 @@
     - [Complement](#complement)
   - [Set Identities](#set-identities)
   - [Tuple](#tuple)
+  - [Relations](#relations)
+    - [Definition](#definition-1)
+    - [Representation of Finite Relations](#representation-of-finite-relations)
+    - [Functions](#functions)
+    - [Relation](#relation)
+    - [Operations on Relations](#operations-on-relations)
+    - [Properties of Relations on a Set](#properties-of-relations-on-a-set)
+    - [Closure of a relation](#closure-of-a-relation)
+    - [Partial Order - Poset](#partial-order---poset)
+    - [Hasse diagrams](#hasse-diagrams)
+    - [Special Elements](#special-elements)
+    - [Special Subsets](#special-subsets)
+    - [Total order](#total-order)
+    - [Equivalence Relations](#equivalence-relations)
+- [Recursive definitions](#recursive-definitions)
+  - [1. What is a recursive definition?](#1-what-is-a-recursive-definition)
+  - [2. General structure](#2-general-structure)
+  - [3. Example](#3-example)
+  - [4. Calculate the sequence](#4-calculate-the-sequence)
+  - [5. How to approach a recursive definition](#5-how-to-approach-a-recursive-definition)
+  - [6. Important notation](#6-important-notation)
+- [Number Theory](#number-theory)
+  - [Divisibility](#divisibility)
+  - [Modular Arithmetic](#modular-arithmetic)
+  - [Prime numbers](#prime-numbers)
+  - [Important theorem](#important-theorem)
 - [Expected Learning Outcome](#expected-learning-outcome)
 
 # Rules of Exponentiation
@@ -958,6 +984,246 @@ Continue with proofs here
 ![Tuple definition](images/tuple-definition.png)
 
 ![Cartesion Product](images/cartesian-product.png)
+
+## Relations
+
+### Definition
+
+![Relations](./images/relations-1.png)
+
+### Representation of Finite Relations
+
+![Relations](./images/repr-relation-1.png)
+
+![Relations](./images/repr-relations-2.png)
+
+### Functions
+
+![Set Funct](./images/set-func-1.png)
+
+![Set Funct 2](./images/set-func-2.png)
+
+![Injective](./images/injective.png)
+
+![Surjective](./images/surjective.png)
+
+![Bijective](./images/bijective.png)
+
+![Func](./images/relation-is-func.png)
+
+### Relation
+
+![Relation on a Set](./images/rel-on-set.png)
+
+![Relation on a Set Example](./images/rel-on-set-example.png)
+
+### Operations on Relations
+
+![Composition of Rel](./images/composition-of-rel.png)
+
+![Composition of Rel](./images/composition-of-rel2.png)
+
+![Composition of Funcs](./images/comp-of-funcs.png)
+
+### Properties of Relations on a Set
+
+![Set prop 1](./images/set-prop-1.png)
+
+![Set prop 2](./images/set-prop-2.png)
+
+![Set prop 3](./images/set-prop-3.png)
+
+### Closure of a relation
+
+![Closure Rel](./images/closure-rel.png)
+
+![Closure Rel 2](./images/closure-rel2.png)
+
+![Closure Rel 3](./images/closure-rel3.png)
+
+### Partial Order - Poset
+
+![Partial Order](./images/partial-order.png)
+
+### Hasse diagrams
+
+![Normal](./images/hasse-normal.png)
+
+![No reflex](./images/hasse-no-reflex.png)
+
+![No trans](./images/hasse-no-trans.png)
+
+![Orient](./images/hasse-orient.png)
+
+### Special Elements
+
+![Special Elements](./images/special-elements.png)
+
+### Special Subsets
+
+![Special Subsets](./images/special-subsets.png)
+
+### Total order
+
+![Total Order](./images/total-order.png)
+
+### Equivalence Relations
+
+![Equivalence Relations](./images/equi-sets.png)
+
+![Equivalence Relations 2](./images/equi-sets2.png)
+
+![Equivalence Classes](./images/equi-classes.png)
+
+![Equivalence Relations 3](./images/equi-sets3.png)
+
+# Recursive definitions
+
+## 1. What is a recursive definition?
+
+A recursive definition defines a sequence using:
+
+1. **Initial value(s):** where the sequence starts.
+2. **Recursive rule:** how to calculate the next value using previous value(s).
+
+## 2. General structure
+
+A recursive definition often looks like this:
+
+\[
+a_n =
+\begin{cases}
+\text{initial value}, & n = 0 \\
+\text{recursive formula}, & n \geq 1
+\end{cases}
+\]
+
+- \(a_n\): the value at position \(n\).
+- \(a_{n-1}\): the previous value.
+- \(n\): the position in the sequence.
+
+## 3. Example
+
+\[
+a_n =
+\begin{cases}
+2, & n = 0 \\
+a_{n-1}+3, & n \geq 1
+\end{cases}
+\]
+
+**First row — starting value:**
+
+\[
+a_0=2
+\]
+
+**Second row — recursive rule:**
+
+\[
+a_n=a_{n-1}+3
+\]
+
+This means: take the previous value and add 3.
+
+## 4. Calculate the sequence
+
+| Position | Calculation | Value |
+|---|---|---|
+| \(a_0\) | Given | 2 |
+| \(a_1\) | \(2+3\) | 5 |
+| \(a_2\) | \(5+3\) | 8 |
+| \(a_3\) | \(8+3\) | 11 |
+| \(a_4\) | \(11+3\) | 14 |
+
+The sequence is:
+
+\[
+2,\ 5,\ 8,\ 11,\ 14,\ldots
+\]
+
+## 5. How to approach a recursive definition
+
+1. Find the initial value(s).
+2. Identify the recursive formula.
+3. Start with the initial value.
+4. Substitute the previous value into the formula.
+5. Repeat to calculate the next values.
+
+## 6. Important notation
+
+| Notation | Meaning |
+|---|---|
+| \(a_n\) | Current value |
+| \(a_{n-1}\) | Previous value |
+| \(a_{n-2}\) | Value two positions before |
+| \(n=0\) | Starting position |
+| \(n\geq1\) | Position 1 or higher |
+
+**Remember:** The first part tells you where to start. The second part tells you how to continue.
+
+
+**Example:**
+
+\[
+a_n =
+\begin{cases}
+n, & 0\leq n\leq 2\\
+2a_{n-3}-a_{n-2}+a_{n-1}, & n\geq 3
+\end{cases}
+\]
+
+**Solution:**
+
+Initial values:
+
+\[
+a_0=0,\quad a_1=1,\quad a_2=2
+\]
+
+Apply the recursive formula:
+
+\[
+\begin{aligned}
+a_3 &= 2a_0-a_1+a_2=1\\
+a_4 &= 2a_1-a_2+a_3=1\\
+a_5 &= 2a_2-a_3+a_4=4
+\end{aligned}
+\]
+
+**Sequence:**
+
+\[
+0,\ 1,\ 2,\ 1,\ 1,\ 4,\ldots
+\]
+
+# Number Theory
+
+## Divisibility
+
+![Divisibility](./images/divisibility.png)
+
+![Div](./images/div-num.png)
+
+![Div2](./images/div-num2.png)
+
+## Modular Arithmetic
+
+![Modular Arithmetic](./images/modular-arith.png)
+
+![Add Congruences](./images/add-congruences.png)
+
+![Add Congruences 2](./images/add-congruences2.png)
+
+![Add Congruences 3](./images/mod-compute.png)
+
+## Prime numbers
+
+![Prime Numbers](./images/prime-numbers.png)
+
+## Important theorem
+
+![Imp theo](./images/imp-theo.png)
 
 # Expected Learning Outcome
 
