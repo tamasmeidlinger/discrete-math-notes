@@ -17,8 +17,7 @@
 - [x] Test 2 - Needs practice
     - Best to just draw up the truth tables
     - For quantifiers just write down what they mean
-- [ ] Test 3
+- [ ] Test 3 - PROOFS
 - [x] Test 4 - Sucked but not fail, need practice
-- [ ] Test 5 - Continue from here
-- [ ] Test 6
-- [ ] Test 7
+- [x] Test 5 - Needs Practice
+- [x] Test 6 - Needs practice
