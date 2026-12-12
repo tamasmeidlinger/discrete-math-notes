@@ -399,39 +399,39 @@ A recursive definition defines a sequence using:
 
 A recursive definition often looks like this:
 
-\[
+$$
 a_n =
 \begin{cases}
 \text{initial value}, & n = 0 \\
 \text{recursive formula}, & n \geq 1
 \end{cases}
-\]
+$$
 
-- \(a_n\): the value at position \(n\).
-- \(a_{n-1}\): the previous value.
-- \(n\): the position in the sequence.
+- $a_n$: the value at position $n$.
+- $a_{n-1}$: the previous value.
+- $n$: the position in the sequence.
 
 ## 3. Example
 
-\[
+$$
 a_n =
 \begin{cases}
 2, & n = 0 \\
 a_{n-1}+3, & n \geq 1
 \end{cases}
-\]
+$$
 
 **First row — starting value:**
 
-\[
+$$
 a_0=2
-\]
+$$
 
 **Second row — recursive rule:**
 
-\[
+$$
 a_n=a_{n-1}+3
-\]
+$$
 
 This means: take the previous value and add 3.
 
@@ -439,17 +439,17 @@ This means: take the previous value and add 3.
 
 | Position | Calculation | Value |
 |---|---|---|
-| \(a_0\) | Given | 2 |
-| \(a_1\) | \(2+3\) | 5 |
-| \(a_2\) | \(5+3\) | 8 |
-| \(a_3\) | \(8+3\) | 11 |
-| \(a_4\) | \(11+3\) | 14 |
+| $a_0$ | Given | 2 |
+| $a_1$ | \(2+3\) | 5 |
+| $a_2$ | \(5+3\) | 8 |
+| $a_3$ | \(8+3\) | 11 |
+| $a_4$ | \(11+3\) | 14 |
 
 The sequence is:
 
-\[
+$$
 2,\ 5,\ 8,\ 11,\ 14,\ldots
-\]
+$$
 
 ## 5. How to approach a recursive definition
 
@@ -463,48 +463,48 @@ The sequence is:
 
 | Notation | Meaning |
 |---|---|
-| \(a_n\) | Current value |
-| \(a_{n-1}\) | Previous value |
-| \(a_{n-2}\) | Value two positions before |
-| \(n=0\) | Starting position |
-| \(n\geq1\) | Position 1 or higher |
+| $a_n$ | Current value |
+| $a_{n-1}$ | Previous value |
+| $a_{n-2}$ | Value two positions before |
+| $n=0$ | Starting position |
+| $n\geq1$ | Position 1 or higher |
 
 **Remember:** The first part tells you where to start. The second part tells you how to continue.
 
 
 **Example:**
 
-\[
+$$
 a_n =
 \begin{cases}
 n, & 0\leq n\leq 2\\
 2a_{n-3}-a_{n-2}+a_{n-1}, & n\geq 3
 \end{cases}
-\]
+$$
 
 **Solution:**
 
 Initial values:
 
-\[
+$$
 a_0=0,\quad a_1=1,\quad a_2=2
-\]
+$$
 
 Apply the recursive formula:
 
-\[
+$$
 \begin{aligned}
 a_3 &= 2a_0-a_1+a_2=1\\
 a_4 &= 2a_1-a_2+a_3=1\\
 a_5 &= 2a_2-a_3+a_4=4
 \end{aligned}
-\]
+$$
 
 **Sequence:**
 
-\[
+$$
 0,\ 1,\ 2,\ 1,\ 1,\ 4,\ldots
-\]
+$$
 
 # Number Theory
 
@@ -540,9 +540,9 @@ a_5 &= 2a_2-a_3+a_4=4
 
 ## Least Common Multiple
 
-\[
+$$
 \boxed{\operatorname{LCM}(a,b)=\frac{|a\cdot b|}{\operatorname{GCD}(a,b)}}
-\]
+$$
 
 ![Least Common Multiple](./images/least-common-multiple.png)
 
