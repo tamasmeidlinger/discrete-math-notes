@@ -530,6 +530,33 @@ $$
 
 ![Prime Numbers](./images/prime-numbers.png)
 
+### Relatively prime (coprime)
+
+Two integers are relatively prime if their **greatest common divisor (GCD) is 1**.
+
+### Pairwise relatively prime
+
+A set of integers is pairwise relatively prime if **every possible pair of numbers is relatively prime**.
+
+Consider the set:
+
+$$
+\{8,15,7\}
+$$
+
+We need to check all possible pairs:
+
+| Pair | GCD | Relatively prime? |
+|---|---:|---|
+| 8 and 15 | 1 | Yes |
+| 8 and 7 | 1 | Yes |
+| 15 and 7 | 1 | Yes |
+
+All pairs have a GCD of 1.
+
+Therefore, the set is **pairwise relatively prime**.
+
+
 ## Important theorem
 
 ![Imp theo](./images/imp-theo.png)
@@ -568,6 +595,150 @@ $$
 
 
 # Matrices
+
+### 1. Matrix Addition
+
+Add corresponding elements (same position) together.
+
+\[
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
++
+\begin{bmatrix}
+e&f\\
+g&h
+\end{bmatrix}
+=
+\begin{bmatrix}
+a+e&b+f\\
+c+g&d+h
+\end{bmatrix}
+\]
+
+### 2. Matrix Multiplication
+
+Multiply each row of the first matrix by each column of the second matrix, then add the products.
+
+\[
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
+\cdot
+\begin{bmatrix}
+e&f\\
+g&h
+\end{bmatrix}
+=
+\begin{bmatrix}
+ae+bg&af+bh\\
+ce+dg&cf+dh
+\end{bmatrix}
+\]
+
+### 3. Boolean Matrix OR (∨)
+
+Compare corresponding elements. The result is 1 if at least one element is 1; otherwise, it is 0.
+
+\[
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
+\vee
+\begin{bmatrix}
+e&f\\
+g&h
+\end{bmatrix}
+=
+\begin{bmatrix}
+a\vee e&b\vee f\\
+c\vee g&d\vee h
+\end{bmatrix}
+\]
+
+### 4. Boolean Matrix Multiplication (⊙)
+
+Multiply corresponding row and column elements using AND (∧), then combine the results using OR (∨).
+
+\[
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
+\odot
+\begin{bmatrix}
+e&f\\
+g&h
+\end{bmatrix}
+=
+\begin{bmatrix}
+(a\land e)\vee(b\land g)&(a\land f)\vee(b\land h)\\
+(c\land e)\vee(d\land g)&(c\land f)\vee(d\land h)
+\end{bmatrix}
+\]
+
+### 5. Matrix Transpose (Aᵀ)
+
+Switch rows and columns. The first row becomes the first column, and the second row becomes the second column.
+
+\[
+\begin{bmatrix}
+a&b&c\\
+d&e&f
+\end{bmatrix}^{T}
+=
+\begin{bmatrix}
+a&d\\
+b&e\\
+c&f
+\end{bmatrix}
+\]
+
+### 6. Symmetric Matrix
+
+A matrix is symmetric if it is equal to its transpose. Elements mirrored across the main diagonal must be equal.
+
+\[
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
+=
+\begin{bmatrix}
+a&c\\
+b&d
+\end{bmatrix}
+\]
+
+Therefore:
+
+\[
+b=c
+\]
+
+### 7. Identity Matrix (I)
+
+An identity matrix has 1s along the main diagonal and 0s everywhere else. Multiplying a compatible matrix by an identity matrix leaves it unchanged.
+
+\[
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
+\cdot
+\begin{bmatrix}
+1&0\\
+0&1
+\end{bmatrix}
+=
+\begin{bmatrix}
+a&b\\
+c&d
+\end{bmatrix}
+\]
 
 ## Definition
 
@@ -614,6 +785,95 @@ $$
 ![Geometric and Arithmetic Sequences](./images/geo-ari-seq.png)
 
 ## Summations
+
+# Sigma Notation (Summation)
+
+The Greek letter Sigma (\(\sum\)) means **summation**, or adding values together.
+
+## Basic example
+
+$$
+\sum_{i=1}^{5} i
+$$
+
+Means: Add all values of \(i\), starting at 1 and ending at 5.
+
+$$
+1+2+3+4+5=15
+$$
+
+## Understanding the notation
+
+$$
+\sum_{i=1}^{5} i^2
+$$
+
+| Part | Meaning |
+|---|---|
+| $\sum$ | Add everything |
+| $i=1$ | Starting value |
+| $5$ | Ending value |
+| $i^2$ | Expression to calculate |
+
+Substitute each value of \(i\):
+
+$$
+1^2+2^2+3^2+4^2+5^2=55
+$$
+
+## Another example
+
+$$
+\sum_{i=0}^{3}(2i+1)
+$$
+
+Substitute each value:
+
+$$
+1+3+5+7=16
+$$
+
+## Remember
+
+- Lower number = where to start.
+- Upper number = where to stop.
+- Expression = what to calculate.
+- Add all resulting values.
+- Both starting and ending values are included.
+
+## Sigma notation rules
+
+### Sum of a constant
+
+$$
+\sum_{i=1}^{n}c=cn
+$$
+
+- $i$ = counter, increases with each iteration.
+- $n$ = upper limit (where to stop).
+- $c$ = constant added \(n\) times.
+
+### Example
+
+$$
+\sum_{i=1}^{4}3=3+3+3+3=12
+$$
+
+### Constant multiplied by the index
+
+$$
+\sum_{i=1}^{n}ci=c\sum_{i=1}^{n}i
+$$
+
+Since $c$ is constant, it can be moved outside the summation.
+
+$$
+\sum_{i=1}^{4}3i
+=3(1)+3(2)+3(3)+3(4)
+=3(1+2+3+4)=30
+$$
+
+### Example
 
 ![Summations](./images/summations.png)
 
