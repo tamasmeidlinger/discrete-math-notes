@@ -291,6 +291,32 @@ Continue with proofs here
 
 ## Relations
 
+### Injective, surjective, bijective
+
+The easiest way to understand these three is to think about inputs and outputs.
+
+![Input output](./images/input-function-output.png)
+
+#### Injective (one-to-one)
+
+**Every input must produce a unique output.**
+
+![Injective - Not Injective](./images/injective-notinj.png)
+
+#### Surjective (onto)
+
+**Every possible output in the codomain must be reached.**
+
+Every possible output can be reached.
+
+Surjective does NOT mean every output is reached exactly once. It only means every output is reached at least once.
+
+#### Bijective
+
+Bijective means every output has exactly ONE corresponding input.
+
+Both injective and surjective
+
 ### Definition
 
 ![Relations](./images/relations-1.png)
@@ -321,6 +347,42 @@ Continue with proofs here
 
 ![Relation on a Set Example](./images/rel-on-set-example.png)
 
+### Relation quick reference
+
+Given:
+
+$$
+f(x)=x+2
+$$
+
+$$
+g(x)=x^2
+$$
+
+**Calculate $(f \circ g)(x)$**
+
+This means:
+
+$$
+(f \circ g)(x)=f(g(x))
+$$
+
+**Calculate $(g \circ f)(x)$**
+
+This means:
+
+$$
+(g \circ f)(x)=g(f(x))
+$$
+
+### Invertse Function
+
+$g(x)$ takes an input and transforms it into an output.
+
+$g^{-1}(x)$ takes that output and transforms it back into the original input.
+
+When it says "The function $g^{-1}(x)$ is defined", it means that the exercise is introducing or specifying the inverse function of $g$.
+
 ### Operations on Relations
 
 ![Composition of Rel](./images/composition-of-rel.png)
@@ -330,6 +392,36 @@ Continue with proofs here
 ![Composition of Funcs](./images/comp-of-funcs.png)
 
 ### Properties of Relations on a Set
+
+#### Quick reference
+
+**1. Reflexive**: Every element must point to itself.
+
+**2. Irreflexive**: No element is allowed to point to itself.
+
+**3. Symmetric**:
+
+If an arrow exists from \(a\) to \(b\), the opposite arrow must also exist from \(b\) to \(a\).
+
+If even ONE arrow is missing its opposite → not symmetric.
+
+**4. Antisymmetric**:
+
+If two **different** elements point to each other, the relation is **NOT** antisymmetric.
+
+If $a \to b$ exists, $b \to a$ cannot exist when $a\neq b$.
+
+**5. Transitivity**
+
+**Transitive** means that if an element points to a second element, and that second element points to a third element, then the first element must also point to the third.
+
+Example:
+- $a \to b$
+- $b \to c$
+- Therefore, $a \to c$ must exist.
+
+If even ONE such required arrow is missing → not transitive.
+
 
 ![Set prop 1](./images/set-prop-1.png)
 
@@ -739,6 +831,10 @@ a&b\\
 c&d
 \end{bmatrix}
 \]
+
+### Matrix rows, colums, graph
+
+![Matrices graph](./images/matrices-graph.jpg)
 
 ## Definition
 
