@@ -235,6 +235,41 @@ Continue with proofs here
 | Real Numbers | $\mathbb{R}$ | All rational and irrational numbers. | $\{-2,0,\frac{1}{2},\sqrt{2},\pi,\ldots\}$ |
 | Complex Numbers | $\mathbb{C}$ | Numbers consisting of a real part and an imaginary part. | $\{2+3i,-1+2i,4,\ldots\}$ |
 
+## Rules for the empty set
+
+| Expression | Result |
+|---|---|
+| $A \cup \emptyset$ | $A$ |
+| $A \cap \emptyset$ | $\emptyset$ |
+| $A \setminus \emptyset$ | $A$ |
+| $\emptyset \setminus A$ | $\emptyset$ |
+| $A \times \emptyset$ | $\emptyset$ |
+| $\emptyset \times A$ | $\emptyset$ |
+| $A \cup A$ | $A$ |
+| $A \cap A$ | $A$ |
+
+### Additional rules
+
+$$
+|\emptyset| = 0
+$$
+
+The empty set has zero elements.
+
+$$
+\emptyset \subseteq A
+$$
+
+The empty set is a subset of every set, including itself.
+
+### Remember
+
+If you need to create pairs, combinations, or intersections with an empty set, the result is empty because there are no elements to work with.
+
+### Any set S with empty element of S
+
+![Empty set thing](./images/empty-set-thing.png)
+
 ## Basics
 
 ### Definition
@@ -692,7 +727,7 @@ $$
 
 Add corresponding elements (same position) together.
 
-\[
+$$
 \begin{bmatrix}
 a&b\\
 c&d
@@ -707,13 +742,13 @@ g&h
 a+e&b+f\\
 c+g&d+h
 \end{bmatrix}
-\]
+$$
 
 ### 2. Matrix Multiplication
 
 Multiply each row of the first matrix by each column of the second matrix, then add the products.
 
-\[
+$$
 \begin{bmatrix}
 a&b\\
 c&d
@@ -728,13 +763,13 @@ g&h
 ae+bg&af+bh\\
 ce+dg&cf+dh
 \end{bmatrix}
-\]
+$$
 
 ### 3. Boolean Matrix OR (∨)
 
 Compare corresponding elements. The result is 1 if at least one element is 1; otherwise, it is 0.
 
-\[
+$$
 \begin{bmatrix}
 a&b\\
 c&d
@@ -749,13 +784,13 @@ g&h
 a\vee e&b\vee f\\
 c\vee g&d\vee h
 \end{bmatrix}
-\]
+$$
 
 ### 4. Boolean Matrix Multiplication (⊙)
 
 Multiply corresponding row and column elements using AND (∧), then combine the results using OR (∨).
 
-\[
+$$
 \begin{bmatrix}
 a&b\\
 c&d
@@ -770,13 +805,13 @@ g&h
 (a\land e)\vee(b\land g)&(a\land f)\vee(b\land h)\\
 (c\land e)\vee(d\land g)&(c\land f)\vee(d\land h)
 \end{bmatrix}
-\]
+$$
 
 ### 5. Matrix Transpose (Aᵀ)
 
 Switch rows and columns. The first row becomes the first column, and the second row becomes the second column.
 
-\[
+$$
 \begin{bmatrix}
 a&b&c\\
 d&e&f
@@ -787,13 +822,13 @@ a&d\\
 b&e\\
 c&f
 \end{bmatrix}
-\]
+$$
 
 ### 6. Symmetric Matrix
 
 A matrix is symmetric if it is equal to its transpose. Elements mirrored across the main diagonal must be equal.
 
-\[
+$$
 \begin{bmatrix}
 a&b\\
 c&d
@@ -803,19 +838,19 @@ c&d
 a&c\\
 b&d
 \end{bmatrix}
-\]
+$$
 
 Therefore:
 
-\[
+$$
 b=c
-\]
+$$
 
 ### 7. Identity Matrix (I)
 
 An identity matrix has 1s along the main diagonal and 0s everywhere else. Multiplying a compatible matrix by an identity matrix leaves it unchanged.
 
-\[
+$$
 \begin{bmatrix}
 a&b\\
 c&d
@@ -830,7 +865,13 @@ c&d
 a&b\\
 c&d
 \end{bmatrix}
-\]
+$$
+
+![Identity Matrices](./images/identity-matrix-stuff.png)
+
+![Identity Matrices 2](./images/identity-matrices-stuff2.png)
+
+![Identity Matrices Solution](./images/identity-matrix-sol.png)
 
 ### Matrix rows, colums, graph
 
@@ -857,6 +898,8 @@ c&d
 ![Matrix Multiplication](./images/matrix-multiplication.png)
 
 ![Matrix Multiplication](./images/matrix-multiplication2.png)
+
+![Matrix Multiplication](./images/matrix-multi.png)
 
 ## Neutral Matrices
 
